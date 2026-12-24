@@ -1,12 +1,12 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Records your AI coding sessions into an archive you host",
   "homepage": "https://tapekeep.dev",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://get.tapekeep.dev/v1.0.2/tapekeep-x86_64-pc-windows-msvc.zip",
-      "hash": "91118baef6ac2a8ef83bb1e733c6a06cdee140a55753ca2fde80b92102374daa"
+      "url": "https://get.tapekeep.dev/v1.0.3/tapekeep-x86_64-pc-windows-msvc.zip",
+      "hash": "48e41110387eeaa6b695b003af75f33bee2ed79d8221cbfc9642c83026a4e3d2"
     }
   },
   "bin": [
