@@ -1,12 +1,12 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Filter large JSON, JSONL, YAML, XML, TOML, and CSV before coding agents read it.",
   "homepage": "https://lyot.dev",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://get.lyot.dev/v0.2.0/lyot-x86_64-pc-windows-msvc.zip",
-      "hash": "6933142b4e712a2d5772581fcf308731ee64008fb807c80a77cbc9248f743951"
+      "url": "https://get.lyot.dev/v0.3.0/lyot-x86_64-pc-windows-msvc.zip",
+      "hash": "8f015e7c1e64cfaaec24a3bb9b9894a7e6185eadf1066f19160864f2949ff11a"
     }
   },
   "bin": [
