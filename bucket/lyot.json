@@ -1,12 +1,12 @@
 {
-  "version": "0.1.7",
-  "description": "Let agents filter large JSON responses, measure token costs and share reviewed rules.",
+  "version": "0.2.0",
+  "description": "Filter large JSON, JSONL, YAML, XML, TOML, and CSV before coding agents read it.",
   "homepage": "https://lyot.dev",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://get.lyot.dev/v0.1.7/lyot-x86_64-pc-windows-msvc.zip",
-      "hash": "9fa9ec1958bda8187c3790bbff7f61efdf418efd0613fcaa64ef0a7b0eea9f3a"
+      "url": "https://get.lyot.dev/v0.2.0/lyot-x86_64-pc-windows-msvc.zip",
+      "hash": "6933142b4e712a2d5772581fcf308731ee64008fb807c80a77cbc9248f743951"
     }
   },
   "bin": [
